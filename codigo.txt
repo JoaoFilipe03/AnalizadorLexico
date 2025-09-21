@@ -1,0 +1,5 @@
+var c: char;
+begin
+    c := 'AB';      // constante char inválida (mais que 1 caractere)
+    writeln("Texto sem fechamento);
+end.
