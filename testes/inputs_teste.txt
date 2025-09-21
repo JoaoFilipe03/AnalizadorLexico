@@ -1,0 +1,46 @@
+// ===== EXEMPLO 1: Programa simples válido =====
+program exemplo1;
+var x, y: integer;
+begin
+    x := 10;
+    y := x + 20;
+    writeln("Resultado:", y);
+end.
+
+// ===== EXEMPLO 2: Uso de real e operadores lógicos =====
+program exemplo2;
+var preco, desconto: real;
+begin
+    preco := 100.50;
+    desconto := 10.0;
+    if preco > 50 and desconto < 20 then
+        writeln("Desconto aplicado");
+end.
+
+// ===== EXEMPLO 3: Uso de char, string e comentários =====
+program exemplo3;
+/* Comentário de bloco
+   deve ser ignorado pelo analisador */
+var letra: char;
+    mensagem: string;
+begin
+    letra := 'A';
+    mensagem := "Olá, mundo!";
+    write(mensagem);
+end.
+
+// ===== EXEMPLO 4: Erro léxico - comentário não fechado =====
+program exemplo4;
+var i: integer;
+begin
+    /* Comentário não fechado
+    i := 10;
+end.
+
+// ===== EXEMPLO 5: Erro léxico - constante char inválida e string não fechada =====
+program exemplo5;
+var c: char;
+begin
+    c := 'AB';      // constante char inválida (mais que 1 caractere)
+    writeln("Texto sem fechamento);
+end.
